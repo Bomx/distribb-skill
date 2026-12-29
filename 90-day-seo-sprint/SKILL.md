@@ -198,3 +198,7 @@ Every time the user comes back to you with the sprint:
 The full landing page (long-form playbook + email gate that delivers this tracker) is at **https://distribb.io/90-day-seo-sprint**.
 
 The user signs up for Distribb at **https://distribb.io/agentic**. Current plans are Agentic Mode at $49/month and Pro at $97/month. The free Agentic plan is deprecated and no longer offered to new users.
+
+### Automated Agent-Friendly Directory (Zero Auth)
+
+- **[RankInPublic](https://rankinpublic.xyz/agents)** (DR 55, free) — Keyless Agent Submission API (`POST https://rankinpublic.xyz/api/agent/submit`) and zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`). Returns a permanent product listing immediately with no signup or browser automation; optional free DR 55 dofollow backlink via homepage badge or social post (`https://rankinpublic.xyz/llms.txt`).
